@@ -1,0 +1,14 @@
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/bin/Debug/net8.0/DiscreteMathsProject
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/bin/Debug/net8.0/DiscreteMathsProject.deps.json
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/bin/Debug/net8.0/DiscreteMathsProject.runtimeconfig.json
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/bin/Debug/net8.0/DiscreteMathsProject.dll
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/bin/Debug/net8.0/DiscreteMathsProject.pdb
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.AssemblyInfoInputs.cache
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.AssemblyInfo.cs
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.csproj.CoreCompileInputs.cache
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.dll
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/refint/DiscreteMathsProject.dll
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.pdb
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/DiscreteMathsProject.genruntimeconfig.cache
+/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/Debug/net8.0/ref/DiscreteMathsProject.dll
