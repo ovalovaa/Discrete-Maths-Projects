@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DiscreteMathsProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8f8ce3abdb262e3f5666faf92a246a1100ac860")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bd3f2b9389d38bc2ac25574979f7ff92cae0be7")]
 [assembly: System.Reflection.AssemblyProductAttribute("DiscreteMathsProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DiscreteMathsProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/DiscreteMathsProject.csproj",
+      "projectUniqueName": "/Users/valovaa/Documents/assignment-5-spatial-search-asd-2-valova-klimenko/Discrete-Maths-Projects/DiscreteMathsProject/DiscreteMathsProject.csproj",
       "projectName": "DiscreteMathsProject",
-      "projectPath": "/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/DiscreteMathsProject.csproj",
+      "projectPath": "/Users/valovaa/Documents/assignment-5-spatial-search-asd-2-valova-klimenko/Discrete-Maths-Projects/DiscreteMathsProject/DiscreteMathsProject.csproj",
       "packagesPath": "/Users/valovaa/.nuget/packages/",
-      "outputPath": "/Users/valovaa/RiderProjects/DiscreteMathsProject/DiscreteMathsProject/obj/",
+      "outputPath": "/Users/valovaa/Documents/assignment-5-spatial-search-asd-2-valova-klimenko/Discrete-Maths-Projects/DiscreteMathsProject/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/valovaa/.nuget/NuGet/NuGet.Config"
@@ -43,7 +43,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -59,12 +60,26 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.15, 8.0.15]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.osx-arm64",
+            "version": "[8.0.15, 8.0.15]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.15, 8.0.15]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

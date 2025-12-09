@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 
 namespace DMReachability
 {
@@ -9,7 +10,7 @@ namespace DMReachability
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-            int n = 5;                
+            int n = 20;                
             double density = 0.3;      
             bool isDirected = true;
             
@@ -42,6 +43,10 @@ namespace DMReachability
 
             Console.WriteLine("\nReachability (BFS, adjacency matrix):");
             PrintMatrix(bfsMatrix);
+            
+            int graphsCount = 100;
+            Console.WriteLine("\nExperimental part\n");
+            Experiment.RunTraversalExperiment(n, density, isDirected, graphsCount);
         }
 
         static void PrintMatrix(bool[,] matrix)
@@ -125,6 +130,7 @@ namespace DMReachability
             }
         }
     }
+
     public static class Reachability
     {
         public static bool[,] BuildReachabilityDFS_List(Graph g)
@@ -161,6 +167,7 @@ namespace DMReachability
                         st.Push(v);
             }
         }
+
         public static bool[,] BuildReachabilityBFS_List(Graph g)
         {
             int n = g.VertexCount;
@@ -198,6 +205,7 @@ namespace DMReachability
                 }
             }
         }
+
         public static bool[,] BuildReachabilityDFS_Matrix(Graph g)
         {
             int n = g.VertexCount;
@@ -308,6 +316,68 @@ namespace DMReachability
             }
 
             return g;
+        }
+    }
+    public static class Experiment
+    {
+        public static void RunTraversalExperiment(
+            int n,
+            double density,
+            bool isDirected,
+            int graphsCount)
+        {
+            Console.WriteLine("Traversal Time Experiment (DFS/BFS, List vs Matrix)");
+            Console.WriteLine($"Vertices (n): {n}");
+            Console.WriteLine($"Density (δ): {density}");
+            Console.WriteLine($"Directed:    {isDirected}");
+            Console.WriteLine($"Graphs:      {graphsCount}\n");
+
+            double dfsListTotalMs   = 0.0;
+            double dfsMatrixTotalMs = 0.0;
+            double bfsListTotalMs   = 0.0;
+            double bfsMatrixTotalMs = 0.0;
+
+            for (int i = 0; i < graphsCount; i++)
+            {
+                if (i % 10 == 0)
+                    Console.WriteLine($"Processed {i} / {graphsCount} graphs...");
+
+                Graph g = GraphGenerator.GenerateRandomGraph(n, density, isDirected);
+                g.BuildAdjacencyMatrix(); 
+
+                var sw = Stopwatch.StartNew();
+
+                sw.Restart();
+                Reachability.BuildReachabilityDFS_List(g);
+                sw.Stop();
+                dfsListTotalMs += sw.Elapsed.TotalMilliseconds;
+
+                sw.Restart();
+                Reachability.BuildReachabilityDFS_Matrix(g);
+                sw.Stop();
+                dfsMatrixTotalMs += sw.Elapsed.TotalMilliseconds;
+
+                sw.Restart();
+                Reachability.BuildReachabilityBFS_List(g);
+                sw.Stop();
+                bfsListTotalMs += sw.Elapsed.TotalMilliseconds;
+
+                sw.Restart();
+                Reachability.BuildReachabilityBFS_Matrix(g);
+                sw.Stop();
+                bfsMatrixTotalMs += sw.Elapsed.TotalMilliseconds;
+            }
+
+            double dfsListAvg   = dfsListTotalMs   / graphsCount;
+            double dfsMatrixAvg = dfsMatrixTotalMs / graphsCount;
+            double bfsListAvg   = bfsListTotalMs   / graphsCount;
+            double bfsMatrixAvg = bfsMatrixTotalMs / graphsCount;
+
+            Console.WriteLine("Average time (without graph generation)");
+            Console.WriteLine($"DFS Matrix: {dfsMatrixAvg:F6} ms — average time (without graph generation)");
+            Console.WriteLine($"DFS Lists:  {dfsListAvg:F6} ms — average time (without graph generation)");
+            Console.WriteLine($"BFS Matrix: {bfsMatrixAvg:F6} ms — average time (without graph generation)");
+            Console.WriteLine($"BFS Списки:  {bfsListAvg:F6} ms — average time (without graph generation)");
         }
     }
 }
